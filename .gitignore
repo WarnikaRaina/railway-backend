@@ -107,8 +107,8 @@ junit.xml
 # Docker volumes and data (managed by docker-compose)
 # Only ignore if you don't want to track docker data
 # Comment out if you need to track specific docker configs
-*.env.docker
-docker-compose.override.yml
+.env.docker
+docker-compose.yml
 
 # ============ Temporary Files ============
 # Temporary and cache directories
